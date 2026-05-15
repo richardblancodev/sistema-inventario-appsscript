@@ -7,6 +7,9 @@ Solución de automatización empresarial desarrollada con **Google Apps Script**
 - **Generación de QR Dinámica:** Creación automática de códigos QR mediante integración con API externa al registrar un producto.
 - **Alertas Automatizadas:** Sistema de escaneo de stock que envía notificaciones por correo electrónico cuando el inventario es crítico.
 
+### 📺 Demostración de Funcionamiento
+  https://github.com/user-attachments/assets/8200e71e-c558-4d87-9def-f3285adc4270
+
 ## 🛠️ Tecnologías Utilizadas
 - Google Apps Script (JavaScript)
 - Google Sheets API
