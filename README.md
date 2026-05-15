@@ -17,3 +17,5 @@ Solución de automatización empresarial desarrollada con **Google Apps Script**
 2. Ve a *Extensiones > Apps Script*.
 3. Copia el código de `codigo.js` de este repositorio y pégalo allí.
 4. Guarda y recarga la hoja de cálculo para ver el nuevo menú.
+
+🚀 [¡Haz clic aquí para crear una copia de la plantilla y probar la automatización en tu cuenta!](https://docs.google.com/spreadsheets/d/1Qdcqs6KuxALIEBXDNpelBM78kWETrAKufQqBgfXOK0s/copy)
